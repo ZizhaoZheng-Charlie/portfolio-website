@@ -11,4 +11,6 @@ export interface TrailPoint {
   x: number;
   y: number;
   timestamp: number;
+  /** px/ms — drives move flashes */
+  speed?: number;
 }

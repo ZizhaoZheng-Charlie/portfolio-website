@@ -4,7 +4,7 @@ import type { NavItem } from "../types/portfolio";
 
 const navItemsConfig: Omit<NavItem, "isActive">[] = [
   { label: "About", href: "#about" },
-  { label: "Projects", href: "#expertise" },
+  { label: "Projects", href: "#projects" },
   { label: "Work", href: "#work" },
   { label: "Contact me", href: "#contact", isButton: true },
 ];
@@ -73,7 +73,7 @@ export const Header: React.FC = () => {
         <div className="flex items-center gap-2">
           <div className="w-6 h-6 bg-gradient-to-b from-yellow-400 to-blue-500 rounded-sm"></div>
           <span className="text-white text-sm">
-            Full Stack Developer · React / TS / Node.js / Express
+            Full Stack Developer · React / TypeScript / Python / AWS
           </span>
         </div>
         <Nav items={navItems} />

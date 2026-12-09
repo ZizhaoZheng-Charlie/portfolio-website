@@ -1,37 +1,47 @@
 {
   "experiences": [
     {
+      "jobTitle": "Founding Software Engineer — Contract",
+      "company": "Edward Transit Express Group (Remote)",
+      "duration": "Dec. 2025 – Present",
+      "summary": "Building AI-powered automation and full-stack systems for logistics operations — container lookup, customs processing, and cloud-backed data pipelines.",
+      "achievements": [
+        "Built AI-powered automation workflows for container lookup, customs processing, and data entry using Python, integrating third-party systems to automate manual operations.",
+        "Developed full-stack applications and data pipelines with Next.js, FastAPI, AWS, Docker, and Terraform, integrating local servers with AWS Fargate for scalable cloud execution.",
+        "Implemented CI/CD with GitHub Actions and infrastructure-as-code with Terraform, automating container builds, deployments, and production infrastructure."
+      ]
+    },
+    {
       "jobTitle": "Full-Stack Software Engineer",
       "company": "Alias Intelligence (On-Site)",
-      "duration": "June 2025 – Nov 2025",
-      "summary": "Delivered full-stack features using TypeScript (backend) and React + shadcn/ui (frontend), improving UI consistency and data reliability.",
+      "duration": "Jun. 2025 – Nov. 2025",
+      "summary": "Shipped production web applications with TypeScript, React, and shadcn/ui while integrating AWS-backed services for data, monitoring, and email workflows.",
       "achievements": [
-        "Built and maintained backend services integrating AWS DynamoDB, CloudWatch, SES, ensuring stability and accurate data flow.",
-        "Refactored legacy code and optimized shared components, improving performance through clearer logic and caching.",
-        "Implemented UX enhancements: filtering, sorting, navigation fixes, and policy/email logic updates.",
-        "Resolved workflow requests, data corrections, and content updates across teams.",
-        "Improved cross-team collaboration by increasing visibility into tasks and communication pipelines."
+        "Developed production web applications using TypeScript, React, and shadcn/ui, building reusable components and responsive interfaces.",
+        "Integrated backend services with AWS DynamoDB, CloudWatch, and SES for scalable data storage, monitoring, logging, and email workflows.",
+        "Refactored legacy components and improved application architecture, maintainability, and runtime performance through reusable services and components."
       ]
     },
     {
       "jobTitle": "Junior Software Engineer",
       "company": "CoinHeatMap (Remote)",
-      "duration": "Nov 2024 – Apr 2025",
-      "summary": "Designed and developed the platform using React, Node.js, and MongoDB, focused on real-time crypto heatmaps and social volume analytics.",
+      "duration": "Nov. 2024 – Apr. 2025",
+      "summary": "Built a real-time cryptocurrency analytics platform with live market data, interactive dashboards, and containerized AWS deployments.",
       "achievements": [
-        "Integrated REST + WebSocket APIs for live market insights and creator trend tracking.",
-        "Built advanced visualizations using D3.js and Chart.js for dynamic, interactive market data.",
-        "Improved performance and scalability using Docker, AWS (S3, EC2), and Cloudflare for high-volume crypto data pipelines."
+        "Built a real-time cryptocurrency analytics platform using React, TypeScript, Node.js, MongoDB, REST APIs, and WebSockets, processing and synchronizing live market data.",
+        "Developed interactive dashboards with D3.js and Chart.js, implementing reusable visualizations for price trends, trading volume, and token performance.",
+        "Containerized services with Docker and deployed applications on AWS, improving deployment consistency across environments."
       ]
     },
     {
-      "jobTitle": "Junior Software Engineer",
-      "company": "LY MarTech (Internship) (Remote)",
-      "duration": "May 2024 – Aug 2024",
-      "summary": "Developed healthcare management dashboards (patients, labs, pharmacy, equipment) using Flask, Docker, Kubernetes.",
+      "jobTitle": "Junior Software Engineer — Internship",
+      "company": "LY MarTech (Remote)",
+      "duration": "May 2024 – Aug. 2024",
+      "summary": "Delivered healthcare dashboards and AI-assisted features on a Flask/Kubernetes stack with secure auth and role-based access.",
       "achievements": [
-        "Implemented secure authentication: login/registration, persistent cookies, HTTPS via Nginx, and multi-level user roles.",
-        "Added features including patient feedback, AI diagnostics, medication reminders, telemedicine tools, and a healthcare chatbot."
+        "Built healthcare dashboards using Python, Flask, Docker, Kubernetes, REST APIs, and Nginx, implementing authentication, HTTPS, and role-based access control.",
+        "Developed AI-assisted healthcare features including conversational chatbots, patient feedback analysis, and automated medication reminders.",
+        "Developed and debugged backend services and API integrations across containerized Kubernetes environments."
       ]
     }
   ]
