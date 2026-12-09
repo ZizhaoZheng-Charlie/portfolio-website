@@ -12,7 +12,7 @@ type Story = StoryObj<typeof Nav>;
 
 const defaultNavItems: NavItem[] = [
   { label: "About", href: "#about", isActive: true },
-  { label: "Expertise", href: "#expertise" },
+  { label: "Projects", href: "#projects" },
   { label: "Work", href: "#work" },
   { label: "Contact me", href: "#contact", isButton: true },
 ];

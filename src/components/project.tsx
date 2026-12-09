@@ -1,5 +1,4 @@
 import React, { useState, useRef, useEffect } from "react";
-import { ElectricTrail } from "./ElectricTrail";
 import type { ProjectProps } from "../types/portfolio";
 
 export const Project: React.FC<ProjectProps> = ({
@@ -36,14 +35,9 @@ export const Project: React.FC<ProjectProps> = ({
 
   return (
     <section
-      id="expertise"
+      id="projects"
       className="relative min-h-screen px-8 py-20 bg-transparent"
     >
-      {/* Electric Trail effect in top-left */}
-      <div className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden">
-        <ElectricTrail color="#00BFFF" enabled={true} />
-      </div>
-
       <div className="relative z-10 max-w-7xl mx-auto">
         {/* Title - Centered */}
         <div className="mb-8 text-center">

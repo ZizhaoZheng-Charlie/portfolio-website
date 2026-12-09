@@ -1,5 +1,5 @@
-import React, { useRef, useState, useEffect, useMemo } from "react";
-import { ElectricTrail } from "./ElectricTrail";
+import React, { useRef, useState, useEffect } from "react";
+import { STAR_FIELD } from "../lib/starField";
 import type { TimelineProps } from "../types/portfolio";
 
 export const Timeline: React.FC<TimelineProps> = ({
@@ -10,17 +10,6 @@ export const Timeline: React.FC<TimelineProps> = ({
   const [canScrollUp, setCanScrollUp] = useState(false);
   const [canScrollDown, setCanScrollDown] = useState(false);
   const [isScrolling, setIsScrolling] = useState(false);
-
-  // Generate star positions once to avoid Math.random() during render
-  const stars = useMemo(() => {
-    return Array.from({ length: 50 }).map(() => ({
-      left: Math.random() * 100,
-      top: Math.random() * 100,
-      width: Math.random() * 2 + 1,
-      height: Math.random() * 2 + 1,
-      animationDuration: Math.random() * 3 + 2,
-    }));
-  }, []);
 
   const checkScrollability = () => {
     if (scrollContainerRef.current) {
@@ -72,15 +61,10 @@ export const Timeline: React.FC<TimelineProps> = ({
       id="work"
       className="relative min-h-screen px-4 md:px-8 py-20 bg-transparent overflow-hidden"
     >
-      {/* Electric Trail effect */}
-      <div className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden">
-        <ElectricTrail color="#00BFFF" enabled={true} />
-      </div>
-
       {/* Stars background effect */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute inset-0 opacity-30">
-          {stars.map((star, i) => (
+          {STAR_FIELD.map((star, i) => (
             <div
               key={i}
               className="absolute rounded-full bg-white"

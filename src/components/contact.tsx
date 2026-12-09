@@ -12,8 +12,8 @@ export function ContactSection() {
         </div>
 
         <p className="text-center text-[#c5d4d8] mb-12 leading-relaxed">
-          If you'd like to discuss frontend work, architecture-heavy problems or
-          products in the FinTech space, feel free to reach out.
+          Open to full-stack roles, automation-heavy products, and teams that
+          care about clean architecture and solid UX — reach out anytime.
         </p>
 
         <div className="border border-[#1e3a42] rounded-lg p-8 bg-[#0d2028]/50">
